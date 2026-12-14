@@ -14,7 +14,7 @@ Software Developer _since 2018_.
 #### Apps and games
 
 - [Stack Attack](https://github.com/IlyasYOY/stack-attack) · Vibe-coded arcade roguelite in Godot for Android and Web. [Play in your browser](https://stack-attack-ilyasyoy.ilyasyoy.chatgpt.site).
-- [Voice Dictation]([https://github.com/IlyasYOY/android-voice-dictation](https://github.com/IlyasYOY/voice-dictation)) · Native voice dictation for Android and macOS with offline speech recognition, OpenAI transcription, optional text editing, and system-wide text insertion.
+- [Voice Dictation](https://github.com/IlyasYOY/voice-dictation) · Native voice dictation for Android and macOS with offline speech recognition, OpenAI transcription, optional text editing, and system-wide text insertion.
 
 
 #### Configuration
